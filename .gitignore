@@ -18,3 +18,5 @@ Thumbs.db
 
 # Local data files (keep structure but ignore actual CSV)
 /data/diabetes.csv
+config.bat
+node_modules
